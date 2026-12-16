@@ -1,4 +1,4 @@
-package Digit;
+package digit;
 
 public class Addthedigit {
 
